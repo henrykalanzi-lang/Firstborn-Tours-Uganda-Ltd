@@ -1,0 +1,472 @@
+
+#img{
+  width: 150px;  
+  border-radius: 5cm;
+}
+/* navbar*/
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+			color: lch(98.08% 1.23 144.64);
+          background-color: hsl(132, 91%, 8%);   
+        text-shadow: black;
+        border-radius: 8px;
+padding: 8px;
+        width: 1240px;
+        left: 0.1px;
+        margin-top: 10px;
+        transition: transform 0.3s;
+        display: flex;
+}
+.container-fluid{
+  display: flex;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: large;
+}
+.navbar-brand{
+  margin-left: 20px;
+
+}
+.navbar-nav{
+  list-style: none;
+  display: flex;
+  gap: 35px;
+  margin-top: 40px;
+  transition: transform 0.3s;
+}
+.navbar a{
+    color: #f8fafa;
+    text-decoration: none;
+}
+.nav-item:hover{
+  transform: scale(1.09);
+}
+.navbar a:hover{
+  transform: scale(1.09);
+}
+
+/* vidoe */
+.hero{
+    position: relative; 
+    height: 100vh;
+    overflow: hidden;
+    width: 80v;
+}
+.hero-text{
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+text-align: center;
+color: hsl(240, 7%, 97%);
+z-index: 2;
+width: 200%;
+
+}
+.hero-text h1{
+  font-size: 80px;
+  font: bolder;
+  font-family: Cambria, Cochin,;
+  font-weight: 700;
+}
+
+.bg-video{
+    position: absolute;
+    top: 0px;
+    left: 60px;
+    width: 90%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 20px;
+    border-bottom: #1eb856;
+    
+}
+
+
+body{
+  background-color: white;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+
+.words{
+  color: hsl(102, 98%, 18%);
+  font-family: 'Arial italic', Arial, sans-serif;
+  text-align: center;
+}
+#h{
+  color: hsl(102, 91%, 36%);
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-align: center; 
+}
+
+.v{
+  width: 700px;
+  height: 500px;
+}
+.afterword{
+  display: flex;
+  gap: 90px;
+}
+.afterword img{
+  flex-direction: 1;
+  width: 33%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 30px;
+}
+/* cards on home page*/
+.cards-home{
+  background-color: white;
+   display: flex;
+  gap: 140px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 20px;
+  transition: 0.3s;
+  overflow: hidden;
+}
+.cards image:hover{
+  transition: scale(1.09);
+}
+
+
+/* arrows in cards*/
+.image{
+  position: relative;
+}
+.arrow{
+  position: absolute;
+  top: 50%;
+  background: white;
+  border: none;
+  padding: 3px;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.left{
+  left: 10px;
+}
+.right{
+  right: 10px;
+}
+
+
+
+/* table*/
+.bwindi-table-wrap {
+  
+  max-width: 1500px;
+ top: 50px;
+  font-family: Arial, sans-serif;
+  padding: 10px;
+  justify-content: left;
+ 
+}
+
+.bwindi-title {
+  background: #f2d600;
+  color: #000;
+  font-size: 20px;
+  font-weight: 800;
+  text-align: center;
+  padding: 10px 8px;
+  margin: 0 0 10px 0;
+  text-transform: uppercase;
+  border-radius: 4px;
+  /* Makes it look like yellow paint in your photo */
+  clip-path: polygon(1% 15%, 98% 0%, 100% 85%, 2% 100%);
+}
+
+.bwindi-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #333;
+}
+
+.bwindi-table th {
+  background: #1e3d1e;
+  color: hwb(0 95% 4%);
+  padding: 10px 8px;
+  font-size: 16px;
+  text-align: center;
+  border: 1px solid #333;
+}
+
+.bwindi-table th:first-child {
+  width: 45%;
+}
+
+.bwindi-table td {
+  padding: 8px 8px;
+  font-size: 15px;
+  border: 1px solid hsl(0, 81%, 4%);
+  vertical-align: middle;
+  color: black;
+}
+
+.bwindi-table td:first-child {
+  text-align: left;
+  font-weight: 500;
+}
+
+/* Numbers in center */
+.bwindi-table td:not(:first-child) {
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Green rows - every other row */
+.bwindi-table tbody tr:nth-child(odd) {
+  background: hwb(43 53% 5%);
+}
+
+.bwindi-table tbody tr:nth-child(even) {
+  background: hwb(0 93% 6%);
+}
+#bwindi{
+  display: flex;
+  gap: 10px;
+  margin-right: 20px;
+}
+#video-b{
+  border-radius: 5px;
+}
+.silver-b {
+  text-align: center;
+  margin-left: 50px;
+}
+
+/* Make it work on phones */
+@media (max-width: 600px) {
+  .bwindi-title {
+    font-size: 16px;
+  }
+  .bwindi-table th, .bwindi-table td {
+    font-size: 13px;
+    padding: 6px 4px;
+  }
+}
+
+
+/*about us*/
+.about-us{
+   margin-top: 200%;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+.about-us h3{
+   font-size: 35px;
+  color: hsl(44, 97%, 47%);
+}
+.about-us p{
+  font-size: 17px;
+  color:hsl(128, 96%, 22%);
+  margin-top: 10px;
+}
+.about-us img{
+  border-radius: 10px;
+}
+.about-us img:hover{
+  transform: scale(1.01);
+}
+
+
+/*our team*/
+.team-intro {
+  margin-top: 200%;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+.team-intro h1 {
+  font-size: 50px;
+  color: #20c2b8;
+}
+.team-intro p {
+  font-size: 17px;
+  color:black;
+  margin-top: 10px;
+}
+
+/*cards*/
+.cards {
+  display: flex;
+  gap: 140px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 20px;
+  background: hwb(50 30% 52%);
+  border-radius: 50px;
+}
+
+.card {
+  grid-area: 20px;
+  width: 420px;
+  background:#1c4b40;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.card-2{
+   grid-area: 20px;
+  width: 420px;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  background-color: #a39371;
+}
+
+.image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+.image img:hover{
+  transform: scale(1.08);
+}
+
+
+.content {
+  padding: 15px;
+  text-align: center;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.content h3 {
+  margin-bottom: 8px;
+  color: yellow;
+}
+
+.content p {
+  color:white;
+  margin-bottom: 10px;
+}
+
+.content a {
+  background: #20c2b8;
+  color: #eff4ef;
+  padding: 10px 25px;
+  border-radius: 20px;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* On phone, make cards full width */
+@media (max-width: 700px) {
+  .card {
+    width: 100%;
+  }
+}
+
+/*footer*/
+.ft-footer {
+  background: lab(35.57% -38.28 40.93);
+  color: #ffffff;
+  padding: 5px ;
+  font-family: Arial, sans-serif;
+
+}
+.ft-footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.ft-footer-top {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.ft-footer-title {
+  color: #f5c542;
+  font-size: 28px;
+  margin: 0 0 8px;
+  letter-spacing: 1px;
+}
+.ft-footer-tagline {
+  color: white;
+  margin: 0;
+  font-size: 15px;
+}
+.ft-footer-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  padding-top: 25px;
+}
+.ft-footer-col {
+  flex: 1;
+  min-width: 250px;
+}
+.ft-footer-col h3 {
+  color: #f5c542;
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+.ft-footer-col p {
+  margin: 8px 0;
+}
+.ft-footer-col a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+.ft-footer-col a:hover {
+  color: #f5c542;
+  text-decoration: underline;
+}
+.ft-footer-center {
+  text-align: center;
+}
+.ft-whatsapp-btn {
+  display: inline-block;
+  background: #25D366;
+  color: white ;
+  padding: 13px 24px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 17px ;
+  margin: 8px 0;
+}
+.ft-whatsapp-btn:hover {
+  background: #1eb856;
+  color:white ;
+  text-decoration: none ;
+}
+.ft-small {
+  color: white ;
+  font-size: 13px;
+}
+.ft-footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  margin-top: 30px;
+  padding-top: 15px;
+  color: white ;
+  font-size: 13px;
+}
+@media (max-width: 700px) {
+  .ft-footer-grid {
+    flex-direction: column;
+    text-align: center;
+  }
+  .ft-footer-title {
+    font-size: 22px;
+  }
+}
